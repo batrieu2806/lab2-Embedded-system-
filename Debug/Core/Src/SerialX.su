@@ -1,0 +1,13 @@
+SerialX.c:15:20:rb_init	16	static
+SerialX.c:16:20:rb_put	24	static
+SerialX.c:21:20:rb_get	16	static
+SerialX.c:27:19:rb_avail	16	static
+SerialX.c:32:6:SerialX_Init	8	static
+SerialX.c:36:6:SerialX_OnRxByte	16	static
+SerialX.c:41:6:SerialX_SendBytes	16	static
+SerialX.c:45:6:SerialX_SendString	16	static
+SerialX.c:49:6:SerialX_SendNum	40	static
+SerialX.c:54:6:SerialX_SendCRLF	8	static
+SerialX.c:60:5:SerialX_Available	8	static
+SerialX.c:61:5:SerialX_ReadByte	16	static
+SerialX.c:64:5:SerialX_ReadLine	24	static
