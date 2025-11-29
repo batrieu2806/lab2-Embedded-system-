@@ -1,0 +1,9 @@
+env_monitor.c:48:13:EnvMonitor_DrawStaticLabels	24	static
+env_monitor.c:66:16:EnvMonitor_AdcToHumidity	16	static
+env_monitor.c:72:20:EnvMonitor_LightLevelString	4	static
+env_monitor.c:78:13:EnvMonitor_ReadSensors	16	static
+env_monitor.c:93:13:EnvMonitor_UpdateLcd	64	static
+env_monitor.c:133:13:EnvMonitor_UpdateAlarm	8	static
+env_monitor.c:173:13:EnvMonitor_SendDataPc	64	static
+env_monitor.c:211:6:EnvMonitor_Init	8	static
+env_monitor.c:234:6:EnvMonitor_Tick	8	static

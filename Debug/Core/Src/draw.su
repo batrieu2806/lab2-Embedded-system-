@@ -1,0 +1,2 @@
+draw.c:12:6:draw_init	24	static
+draw.c:33:6:draw_tick	32	static

@@ -1,0 +1,6 @@
+at24c.c:13:7:at24c_init	8	static
+at24c.c:18:10:at24c_ReadOneByte	40	static
+at24c.c:25:7:at24c_WriteOneByte	32	static
+at24c.c:31:10:at24c_Check	16	static
+at24c.c:46:7:at24c_Read	24	static
+at24c.c:55:7:at24c_Write	16	static

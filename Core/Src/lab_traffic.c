@@ -171,7 +171,7 @@ static void draw_timer(void)
     lcd_ShowStr(8, 240, line, GRAY, WHITE, 16, 1);
 }
 
-static void draw_edit_screen(const char* label, uint8_t value, uint8_t blink_on)
+static void draw_edit_screen(const char* label, uint8_t value, uint8_t blink_on){
 
     lcd_Clear(WHITE);
     lcd_StrCenter(0, 10, label, BLUE, WHITE, 16, 1);

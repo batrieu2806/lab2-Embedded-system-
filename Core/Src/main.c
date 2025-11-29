@@ -19,14 +19,19 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "adc.h"
+#include "dma.h"
 #include "i2c.h"
 #include "spi.h"
 #include "tim.h"
 #include "usart.h"
 #include "gpio.h"
 #include "fsmc.h"
-#include "SerialX.h"
-#include "UartTimeSet.h"
+#include "software_timer.h"
+#include "touch.h"
+#include "lcd.h"
+#include "snake.h"
+#include "draw.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -96,14 +101,21 @@ int main(void)
   MX_TIM2_Init();
   MX_SPI1_Init();
   MX_I2C1_Init();
+  MX_DMA_Init();
+  MX_ADC1_Init();
   MX_USART1_UART_Init();
+  MX_TIM13_Init();
+  MX_TIM1_Init();
   /* USER CODE BEGIN 2 */
   system_init();
+  snake_init();
+  //draw_init();
   //Traffic_init();
-  RTCUI_Init();
+  //RTCUI_Init();
   //SerialX_Init();
   //uart_init_rs232();
  // UartTimeSet_Init();
+  //EnvMonitor_Init();
 
   /* USER CODE END 2 */
 
@@ -116,9 +128,12 @@ int main(void)
 
     /* USER CODE BEGIN 3 */
 	  //Traffic_loop();
-	 RTCUI_Tick();
+	 //RTCUI_Tick();
 	  //button_Scan();
 	  //UartTimeSet_Tick();
+	  //EnvMonitor_Tick();
+	  //draw_tick();
+	  snake_tick();
   }
   /* USER CODE END 3 */
 }
@@ -174,9 +189,13 @@ static void system_init(void)
     MX_FSMC_Init();
     MX_TIM2_Init();
     MX_SPI1_Init();
+    timer_init();
     lcd_init();
     button_init();
     ds3231_init();
+    at24c_init();
+    touch_init();
+    //setTimer2(50);
 }
 
 /* USER CODE END 4 */

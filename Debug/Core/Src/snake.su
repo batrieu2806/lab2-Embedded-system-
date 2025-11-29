@@ -1,0 +1,11 @@
+snake.c:74:16:inRect	16	static
+snake.c:81:13:draw_cell	48	static
+snake.c:90:13:draw_grid_background	16	static
+snake.c:106:13:spawn_food	16	static
+snake.c:124:13:reset_game	8	static
+snake.c:140:13:draw_game_objects	16	static
+snake.c:155:13:snake_step	32	static
+snake.c:197:13:draw_menu	24	static
+snake.c:210:13:draw_controls	24	static
+snake.c:235:6:snake_init	8	static
+snake.c:246:6:snake_tick	24	static

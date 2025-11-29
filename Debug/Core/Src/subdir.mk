@@ -7,8 +7,14 @@
 C_SRCS += \
 ../Core/Src/SerialX.c \
 ../Core/Src/UartTimeSet.c \
+../Core/Src/adc.c \
+../Core/Src/at24c.c \
 ../Core/Src/button.c \
+../Core/Src/buzzer.c \
+../Core/Src/dma.c \
+../Core/Src/draw.c \
 ../Core/Src/ds3231.c \
+../Core/Src/env_monitor.c \
 ../Core/Src/fsmc.c \
 ../Core/Src/gpio.c \
 ../Core/Src/i2c.c \
@@ -16,6 +22,9 @@ C_SRCS += \
 ../Core/Src/lcd.c \
 ../Core/Src/main.c \
 ../Core/Src/rtc_ui.c \
+../Core/Src/sensor.c \
+../Core/Src/snake.c \
+../Core/Src/software_timer.c \
 ../Core/Src/spi.c \
 ../Core/Src/stm32f4xx_hal_msp.c \
 ../Core/Src/stm32f4xx_it.c \
@@ -23,6 +32,7 @@ C_SRCS += \
 ../Core/Src/sysmem.c \
 ../Core/Src/system_stm32f4xx.c \
 ../Core/Src/tim.c \
+../Core/Src/touch.c \
 ../Core/Src/uart.c \
 ../Core/Src/usart.c \
 ../Core/Src/utils.c 
@@ -30,8 +40,14 @@ C_SRCS += \
 C_DEPS += \
 ./Core/Src/SerialX.d \
 ./Core/Src/UartTimeSet.d \
+./Core/Src/adc.d \
+./Core/Src/at24c.d \
 ./Core/Src/button.d \
+./Core/Src/buzzer.d \
+./Core/Src/dma.d \
+./Core/Src/draw.d \
 ./Core/Src/ds3231.d \
+./Core/Src/env_monitor.d \
 ./Core/Src/fsmc.d \
 ./Core/Src/gpio.d \
 ./Core/Src/i2c.d \
@@ -39,6 +55,9 @@ C_DEPS += \
 ./Core/Src/lcd.d \
 ./Core/Src/main.d \
 ./Core/Src/rtc_ui.d \
+./Core/Src/sensor.d \
+./Core/Src/snake.d \
+./Core/Src/software_timer.d \
 ./Core/Src/spi.d \
 ./Core/Src/stm32f4xx_hal_msp.d \
 ./Core/Src/stm32f4xx_it.d \
@@ -46,6 +65,7 @@ C_DEPS += \
 ./Core/Src/sysmem.d \
 ./Core/Src/system_stm32f4xx.d \
 ./Core/Src/tim.d \
+./Core/Src/touch.d \
 ./Core/Src/uart.d \
 ./Core/Src/usart.d \
 ./Core/Src/utils.d 
@@ -53,8 +73,14 @@ C_DEPS += \
 OBJS += \
 ./Core/Src/SerialX.o \
 ./Core/Src/UartTimeSet.o \
+./Core/Src/adc.o \
+./Core/Src/at24c.o \
 ./Core/Src/button.o \
+./Core/Src/buzzer.o \
+./Core/Src/dma.o \
+./Core/Src/draw.o \
 ./Core/Src/ds3231.o \
+./Core/Src/env_monitor.o \
 ./Core/Src/fsmc.o \
 ./Core/Src/gpio.o \
 ./Core/Src/i2c.o \
@@ -62,6 +88,9 @@ OBJS += \
 ./Core/Src/lcd.o \
 ./Core/Src/main.o \
 ./Core/Src/rtc_ui.o \
+./Core/Src/sensor.o \
+./Core/Src/snake.o \
+./Core/Src/software_timer.o \
 ./Core/Src/spi.o \
 ./Core/Src/stm32f4xx_hal_msp.o \
 ./Core/Src/stm32f4xx_it.o \
@@ -69,6 +98,7 @@ OBJS += \
 ./Core/Src/sysmem.o \
 ./Core/Src/system_stm32f4xx.o \
 ./Core/Src/tim.o \
+./Core/Src/touch.o \
 ./Core/Src/uart.o \
 ./Core/Src/usart.o \
 ./Core/Src/utils.o 
